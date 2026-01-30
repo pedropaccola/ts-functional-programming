@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "noPropertyAccessFromIndexSignature": true,
+        "noUnusedLocals": true,
+        "outDir": "dist",
+        "target": "es2024",
+        "skipLibCheck": true,
+        "strictPropertyInitialization": true,
+        "strict": true,
+    },
+    "include": [
+        "src",
+    ]
+}
