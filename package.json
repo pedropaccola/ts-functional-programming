@@ -8,13 +8,18 @@
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "npm run lint && tsc",
     "dev": "tsx src/index.ts",
+    "lint": "eslint . --flag unstable_native_nodejs_ts_config",
     "start": "npm run build && node dist/index.js"
   },
   "devDependencies": {
+    "@eslint/js": "10.0.1",
     "@types/node": "25.0.10",
+    "eslint": "10.0.1",
+    "globals": "17.3.0",
+    "tsx": "4.21.0",
     "typescript": "5.9.3",
-    "tsx": "4.21.0"
+    "typescript-eslint": "8.56.1"
   }
 }
