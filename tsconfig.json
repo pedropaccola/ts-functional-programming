@@ -10,9 +10,7 @@
         "target": "es2024",
         "skipLibCheck": true,
         "strictPropertyInitialization": true,
-        "strict": true,
+        "strict": true
     },
-    "include": [
-        "src",
-    ]
+    "include": ["src"]
 }

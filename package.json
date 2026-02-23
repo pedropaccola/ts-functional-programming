@@ -1,25 +1,27 @@
 {
-  "name": "ts-functional-programming",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Study project from \"Functional Programming with Kotlin\" with examples and exercises translated into Typescript",
-  "license": "BSD-3-Clause",
-  "author": "Pedro Paccola <paccolapedro@gmail.com>",
-  "type": "module",
-  "main": "dist/index.js",
-  "scripts": {
-    "build": "npm run lint && tsc",
-    "dev": "tsx src/index.ts",
-    "lint": "eslint . --flag unstable_native_nodejs_ts_config",
-    "start": "npm run build && node dist/index.js"
-  },
-  "devDependencies": {
-    "@eslint/js": "10.0.1",
-    "@types/node": "25.0.10",
-    "eslint": "10.0.1",
-    "globals": "17.3.0",
-    "tsx": "4.21.0",
-    "typescript": "5.9.3",
-    "typescript-eslint": "8.56.1"
-  }
+    "name": "ts-functional-programming",
+    "private": true,
+    "version": "1.0.0",
+    "description": "Study project from \"Functional Programming with Kotlin\" with examples and exercises translated into Typescript",
+    "license": "BSD-3-Clause",
+    "author": "Pedro Paccola <paccolapedro@gmail.com>",
+    "type": "module",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "npm run lint && npm run format && tsc",
+        "dev": "tsx src/index.ts",
+        "format": "prettier . --write ",
+        "lint": "eslint . --flag unstable_native_nodejs_ts_config",
+        "start": "npm run build && node dist/index.js"
+    },
+    "devDependencies": {
+        "@eslint/js": "10.0.1",
+        "@types/node": "25.0.10",
+        "eslint": "10.0.1",
+        "globals": "17.3.0",
+        "prettier": "3.8.1",
+        "tsx": "4.21.0",
+        "typescript": "5.9.3",
+        "typescript-eslint": "8.56.1"
+    }
 }
